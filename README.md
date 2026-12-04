@@ -63,7 +63,7 @@ wedding-invitation/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/SindhuriPabbu/AshwinsSai.git
 ```
 
 ### 2. Navigate to the Project Directory
